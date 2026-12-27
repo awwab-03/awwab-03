@@ -2,7 +2,7 @@
 
 Full-stack developer and CS graduate from **FAST-NUCES Islamabad**. I build and deploy web applications with **React, FastAPI, Node.js and AWS**, and add applied AI on top: **multi-agent LLM systems, RAG and computer vision**.
 
-📍 Islamabad, Pakistan · 🌐 [Portfolio](https://resume-porfolio.vercel.app) · 💼 Open to full-stack / AI engineering roles
+📍 Islamabad, Pakistan · 🌐 [Portfolio](https://awwab-aamir.vercel.app) · 💼 Open to full-stack / AI engineering roles
 
 ---
 
